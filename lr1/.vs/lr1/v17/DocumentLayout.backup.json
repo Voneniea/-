@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fanas\\Desktop\\_\\\u0443\u0447\u0435\u0431\u0430\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0418\u041E\u041F\u041E\\lr1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8F22D3-0C60-4333-9674-B362F4AD5990}|5.2\\5.2.csproj|c:\\users\\fanas\\desktop\\_\\\u0443\u0447\u0435\u0431\u0430\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0442\u0438\u043E\u043F\u043E\\lr1\\5.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8F22D3-0C60-4333-9674-B362F4AD5990}|5.2\\5.2.csproj|solutionrelative:5.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6C5C215-27CC-42B4-961A-C0DBAC9AE8E6}|lr1\\lr1.csproj|c:\\users\\fanas\\desktop\\_\\\u0443\u0447\u0435\u0431\u0430\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0442\u0438\u043E\u043F\u043E\\lr1\\lr1\\1.1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6C5C215-27CC-42B4-961A-C0DBAC9AE8E6}|lr1\\lr1.csproj|solutionrelative:lr1\\1.1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BCEF62-9441-477B-8125-7FF451932EC2}|2\\lr1.2.csproj|c:\\users\\fanas\\desktop\\_\\\u0443\u0447\u0435\u0431\u0430\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0442\u0438\u043E\u043F\u043E\\lr1\\2\\1.2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73BCEF62-9441-477B-8125-7FF451932EC2}|2\\lr1.2.csproj|solutionrelative:2\\1.2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fanas\\Desktop\\_\\\u0443\u0447\u0435\u0431\u0430\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0418\u041E\u041F\u041E\\lr1\\5.2\\Program.cs",
+              "RelativeDocumentMoniker": "5.2\\Program.cs",
+              "ToolTip": "C:\\Users\\fanas\\Desktop\\_\\\u0443\u0447\u0435\u0431\u0430\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0418\u041E\u041F\u041E\\lr1\\5.2\\Program.cs",
+              "RelativeToolTip": "5.2\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T01:12:43.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "1.1.cs",
+              "DocumentMoniker": "C:\\Users\\fanas\\Desktop\\_\\\u0443\u0447\u0435\u0431\u0430\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0418\u041E\u041F\u041E\\lr1\\lr1\\1.1.cs",
+              "RelativeDocumentMoniker": "lr1\\1.1.cs",
+              "ToolTip": "C:\\Users\\fanas\\Desktop\\_\\\u0443\u0447\u0435\u0431\u0430\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0418\u041E\u041F\u041E\\lr1\\lr1\\1.1.cs",
+              "RelativeToolTip": "lr1\\1.1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T00:19:10.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "1.2.cs",
+              "DocumentMoniker": "C:\\Users\\fanas\\Desktop\\_\\\u0443\u0447\u0435\u0431\u0430\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0418\u041E\u041F\u041E\\lr1\\2\\1.2.cs",
+              "RelativeDocumentMoniker": "2\\1.2.cs",
+              "ToolTip": "C:\\Users\\fanas\\Desktop\\_\\\u0443\u0447\u0435\u0431\u0430\\5 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0418\u041E\u041F\u041E\\lr1\\2\\1.2.cs",
+              "RelativeToolTip": "2\\1.2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T00:19:06.343Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
